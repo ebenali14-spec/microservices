@@ -1,0 +1,15 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Système
+.DS_Store
+Thumbs.db
